@@ -7,3 +7,6 @@ The DrowFacts Project is something I threw together in basically a weekend's tim
 
 ## Detail Sections
 Below are the subsections of this wiki where you can see details of the different aspects of DrowFacts! that I created to be used for different purposes.
+
+## Sources and Inspiration
+For my facts on Drow I drew insight and facts themselves from various places on the Internet. I wanted to point people to those sources in case people have an interest in the D&D monster which gained so much popularity that it became a playable character race: the drow. [Note, in DrowFacts! I capitalize "Drow" as part of the over-the-top enthusiasm that is meant to be conveyed in the facts that are being delivered. This is also the purpose of the use of exclamation points]
