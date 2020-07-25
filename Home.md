@@ -4,6 +4,11 @@
 The DrowFacts Project is something I threw together in basically a weekend's time after doing some training in App Inventor, and using some prior knowledge of JavaScript and a lot of Google searching. This is meant as a (lightly) educational project, but also as a place for me to record my own knowledge about this process so that I can remember what I did to get this working. And if you're interested, you can see what I did as well!
 
 ## Links
+[The DrowFacts Android App](https://github.com/drowfacts/drowfacts.github.io/raw/master/DrowFacts.apk) - This link will download the android app to your computer. If you go to that link on your Android phone, it will download the app and ask you whether you would like to install it. You may have to authorize installing apps from unknown sources as a part of that process. It that makes you nervous, you can [read more about it here before you decide](https://www.makeuseof.com/tag/safe-install-android-apps-unknown-sources/). You can also download the code directly and build it yourself on App Inventor.
+
+[The App Inventor AI file](https://github.com/drowfacts/drowfacts.github.io/raw/master/DrowFacts.aia) -- This will download the App Inventor project to your machine, which you could import into App Inventor and build the app yourself.
+
+[drowfacts.com](http://www.drowfacts.com) -- This is the website for DrowFacts! -- the live web app. If you have iOS (or you just don't want to install an app on Android) you can visit this site and then save a link to the site on your homepage with your browser. [Here's an explanation of that process works](https://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/).
 
 ## Detail Sections
 Below are the subsections of this wiki where you can see details of the different aspects of DrowFacts! that I created to be used for different purposes.
