@@ -20,4 +20,31 @@ Below are the subsections of this wiki where you can see details of the differen
 * [App Inventor / Android App Details](https://github.com/drowfacts/drowfacts.github.io/wiki/DrowFacts-Android-App-Details)
 
 ## Sources and Inspiration
+### Sources
 For my facts on Drow I drew insight and facts themselves from various places on the Internet. I wanted to point people to those sources in case people have an interest in the D&D monster which gained so much popularity that it became a playable character race: the drow. [_Note, in DrowFacts! I capitalize "Drow" as part of the over-the-top enthusiasm that is meant to be conveyed in the facts that are being delivered. This is also the purpose of the use of exclamation points_]
+
+* [Wikipedia page for Drow](https://en.wikipedia.org/wiki/Drow)
+* [The Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Drow)
+* [D&D Lore Wiki](https://dungeonsdragons.fandom.com/wiki/Drow)
+
+### Inspiration
+
+The inspiration for this idea is an Internet meme based on an epic (alleged) trolling that was posted on Reddit years ago. [Here is the thread](https://www.reddit.com/r/funny/comments/owx3v/so_my_little_cousin_posted_on_fb_that_he_was/) (viewer discretion advised). Here's part of the screenshot:
+
+![Catfacts](https://i.imgur.com/rsQ93.png)
+
+## Future Direction
+There's something satisfyingly cheesy about the site/app in its current form. The original goal was to *just* get a text string website up and running for Moobot on the D&D gaming group's Twitch channel. And that part will likely remain exactly the way it is. But perhaps I will make the Android app (and/or the webapp, although that is less likely) actually responsive to user inputs. A trolling app would be fun.
+
+An app that automatically texts your friends would be fun as well.
+
+So:
+* Possible feature updates
+  * Add interactivity (possible AI practice)
+  * Add actual fun "trolling" behavior to exercise integration with phone features. AMUSE YOUR FRIENDS
+* Possible appearance/UI updates
+  * Less bare appearance, but more cheesy.
+  * Some cheesy graphics?
+* Educational
+  * More details on how to do this yourself
+  * Actual lesson plans for students to create their own apps that use web access in App Inventor, but for entirely-different and student-led projects?
